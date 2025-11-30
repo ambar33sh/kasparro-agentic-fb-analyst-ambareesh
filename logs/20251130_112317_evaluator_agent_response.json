@@ -1,0 +1,12 @@
+{
+  "validation_status": "PASS",
+  "checks": [
+    {
+      "metric": "roas",
+      "expected": 1.3572,
+      "actual": 1.3572,
+      "pass": true
+    }
+  ],
+  "confidence_in_validation": 0.9
+}

@@ -1,0 +1,60 @@
+{
+  "agent": "creative_generator",
+  "timestamp": "20251130_100614",
+  "input": {
+    "evaluations": [
+      {
+        "insight": {
+          "hypothesis": "Primary driver: No clear single-driver detected",
+          "primary_driver": "No clear single-driver detected",
+          "evidence": {
+            "metric": "roas",
+            "current": 5.0,
+            "previous": 2.1212,
+            "delta_pct": 1.3572
+          },
+          "confidence": 0.5
+        },
+        "validation": {
+          "validation_status": "PASS",
+          "checks": [
+            {
+              "metric": "roas",
+              "expected": 1.3572,
+              "actual": 1.3572,
+              "pass": true
+            }
+          ],
+          "confidence_in_validation": 0.9
+        }
+      }
+    ]
+  },
+  "output": [
+    {
+      "campaign": "No clear single-driver detected",
+      "inspiration_examples": [
+        "High-support sports bras",
+        "Comfy men boxers - buy now!",
+        "New premium boxers!"
+      ],
+      "suggestions": [
+        {
+          "headline": "High-support sports bras \u2014 Now at a great price",
+          "body": "High-support sports bras",
+          "cta": "Shop now"
+        },
+        {
+          "headline": "Comfy men boxers - buy now! \u2014 Now at a great price",
+          "body": "Comfy men boxers - buy now!",
+          "cta": "Shop now"
+        },
+        {
+          "headline": "New premium boxers! \u2014 Now at a great price",
+          "body": "New premium boxers!",
+          "cta": "Shop now"
+        }
+      ]
+    }
+  ]
+}

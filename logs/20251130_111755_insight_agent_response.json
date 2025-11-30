@@ -1,0 +1,13 @@
+[
+  {
+    "hypothesis": "Primary driver: No clear single-driver detected",
+    "primary_driver": "No clear single-driver detected",
+    "evidence": {
+      "metric": "roas",
+      "current": 5.0,
+      "previous": 2.1212,
+      "delta_pct": 1.3572
+    },
+    "confidence": 0.5
+  }
+]

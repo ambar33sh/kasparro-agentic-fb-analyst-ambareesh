@@ -1,0 +1,25 @@
+{
+  "campaign": "No clear single-driver detected",
+  "inspiration_examples": [
+    "High-support sports bras",
+    "Comfy men boxers - buy now!",
+    "New premium boxers!"
+  ],
+  "suggestions": [
+    {
+      "headline": "High-support sports bras \u2014 Now at a great price",
+      "body": "High-support sports bras",
+      "cta": "Shop now"
+    },
+    {
+      "headline": "Comfy men boxers - buy now! \u2014 Now at a great price",
+      "body": "Comfy men boxers - buy now!",
+      "cta": "Shop now"
+    },
+    {
+      "headline": "New premium boxers! \u2014 Now at a great price",
+      "body": "New premium boxers!",
+      "cta": "Shop now"
+    }
+  ]
+}

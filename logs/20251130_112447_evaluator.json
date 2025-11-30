@@ -1,0 +1,46 @@
+{
+  "agent": "evaluator",
+  "timestamp": "20251130_112447",
+  "input": {
+    "insights": [
+      {
+        "hypothesis": "Primary driver: No clear single-driver detected",
+        "primary_driver": "No clear single-driver detected",
+        "evidence": {
+          "metric": "roas",
+          "current": 5.0,
+          "previous": 2.1212,
+          "delta_pct": 1.3572
+        },
+        "confidence": 0.5
+      }
+    ]
+  },
+  "output": [
+    {
+      "insight": {
+        "hypothesis": "Primary driver: No clear single-driver detected",
+        "primary_driver": "No clear single-driver detected",
+        "evidence": {
+          "metric": "roas",
+          "current": 5.0,
+          "previous": 2.1212,
+          "delta_pct": 1.3572
+        },
+        "confidence": 0.5
+      },
+      "validation": {
+        "validation_status": "PASS",
+        "checks": [
+          {
+            "metric": "roas",
+            "expected": 1.3572,
+            "actual": 1.3572,
+            "pass": true
+          }
+        ],
+        "confidence_in_validation": 0.9
+      }
+    }
+  ]
+}

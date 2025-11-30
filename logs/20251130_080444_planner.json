@@ -1,0 +1,39 @@
+{
+  "agent": "planner",
+  "timestamp": "20251130_080444",
+  "input": {
+    "query": "Analyze ROAS drop in last 7 days"
+  },
+  "output": {
+    "goal": "Analyze ROAS drop in last 7 days",
+    "steps": [
+      {
+        "id": 1,
+        "agent": "DataAgent",
+        "action": "get_performance_summary",
+        "params": {
+          "lookback": 7
+        }
+      },
+      {
+        "id": 2,
+        "agent": "InsightAgent",
+        "action": "generate_insight",
+        "input_from_step": 1
+      },
+      {
+        "id": 3,
+        "agent": "EvaluatorAgent",
+        "action": "validate",
+        "input_from_step": 2
+      },
+      {
+        "id": 4,
+        "agent": "CreativeGenerator",
+        "action": "generate_alternatives",
+        "input_from_step": 3
+      }
+    ],
+    "reasoning": "User query includes lookback=7; running DataAgent for last 7 days to compute deltas."
+  }
+}

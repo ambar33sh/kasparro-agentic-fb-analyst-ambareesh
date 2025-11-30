@@ -1,0 +1,11 @@
+date,campaign_name,adset_name,spend,impressions,clicks,ctr,purchases,revenue,roas,creative_type,creative_message,audience_type,platform,country
+2025-11-22,Men Boxers_campaign,A1,150,20000,160,0.0084,4,400,2.67,image,Comfy men boxers - buy now!,males_18-35,facebook,IN
+2025-11-23,Men Boxers_campaign,A1,140,19000,135,0.0071,3,300,2.14,image,Comfy men boxers - buy now!,males_18-35,facebook,IN
+2025-11-24,Women Sports Bras_campaign,B2,300,25000,300,0.0128,8,1500,5.0,video,High-support sports bras,females_18-35,facebook,IN
+2025-11-25,Women Sports Bras_campaign,B2,320,26000,310,0.0121,9,1700,5.31,video,High-support sports bras,females_18-35,facebook,IN
+2025-11-26,Kids Underwear_campaign,C3,50,8000,40,0.0051,1,100,2.0,image,Soft kids underwear,parents,facebook,IN
+2025-11-27,Men Boxers_campaign,A1,160,21000,170,0.0081,5,530,3.31,image,Comfy men boxers - buy now!,males_18-35,facebook,IN
+2025-11-28,New Launch_campaign,D4,500,70000,700,0.0142,20,3000,6.0,video,New premium boxers!,broad,facebook,IN
+2025-11-29,Women Sports Bras_campaign,B2,310,25500,310,0.0122,18,1800,5.97,video,High-support sports bras,females_18-35,facebook,IN
+2025-11-30,Men Boxers_campaign,A1,170,22000,160,0.0073,4,420,2.47,image,Comfy men boxers - buy now!,males_18-35,facebook,IN
+2025-11-21,Old_campaign,E5,40,4500,30,0.0067,0,0,0.0,image,Old creative,mixed,facebook,IN
